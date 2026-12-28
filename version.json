@@ -1,8 +1,8 @@
 {
-  "version": "12.2.5",
+  "version": "12.2.6",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.5/reel-squad-bundle-12.2.5.zip",
-  "sha256": "4d07b277f7f977d9241e160f64937d8b18c766867a8ae9f792d1a7edb070b512",
-  "notes": "Duplicate hero cards, P2P 1v1 Ante Wagers & Friend Trading/Gifting",
-  "releasedAt": "2026-12-28T23:19:51Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.6/reel-squad-bundle-12.2.6.zip",
+  "sha256": "65ea3582228dba078fed101fba80baa4c9c8afa2e2d1fe3afdf0d68a937fe92d",
+  "notes": "Clean bottom-tab navigation, card-chest icons & 4-5 star rarity curve",
+  "releasedAt": "2026-12-28T23:29:35Z"
 }
