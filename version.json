@@ -1,8 +1,8 @@
 {
-  "version": "12.2.3",
+  "version": "12.2.4",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.3/reel-squad-bundle-12.2.3.zip",
-  "sha256": "8744406c3a4079893f13d87db1fec8141242b0bf872055cd54d0d62d64b054da",
-  "notes": "Visual card UI overhaul across Shop, Chests, Relics, Bounties & Chapters",
-  "releasedAt": "2026-12-28T22:23:29Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.4/reel-squad-bundle-12.2.4.zip",
+  "sha256": "ad65be89d2415f2d799335d8c1ada54c2c559ef04270433a685ca7483fdbb434",
+  "notes": "Cleaner calm UI + Android system Back button support",
+  "releasedAt": "2026-12-28T22:53:16Z"
 }
