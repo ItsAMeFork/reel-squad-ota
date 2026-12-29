@@ -1,8 +1,8 @@
 {
-  "version": "12.2.7",
+  "version": "12.2.8",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.7/reel-squad-bundle-12.2.7.zip",
-  "sha256": "3395f100b38e1908893739f9cf0271f02ef6f8799197cf1ce9f2596ead1471d7",
-  "notes": "Interactive hands-on spotlight tutorial",
-  "releasedAt": "2026-12-29T00:38:39Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.8/reel-squad-bundle-12.2.8.zip",
+  "sha256": "f17ae0b1608899ef5fe26a43b3e668de2f4fd7e17094d296d354612267bdd962",
+  "notes": "Live Cloudflare accounts, login-first flow & server-verified cards",
+  "releasedAt": "2026-12-29T01:01:49Z"
 }
