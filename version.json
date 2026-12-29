@@ -1,22 +1,22 @@
 {
-  "version": "12.3.0",
+  "version": "12.3.1",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.3.0/reel-squad-bundle-12.3.0.zip",
-  "sha256": "ee1ad25113ce7e2ad5099be4a61efc49efc5e0a47b6e0712875b886f49473f9d",
-  "notes": "Run map, reel building, hold & nudge",
-  "releasedAt": "2026-12-29T09:30:43Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.3.1/reel-squad-bundle-12.3.1.zip",
+  "sha256": "2d41caa811aac4877beabdac2fc7ab86ce398ea7f51fe339cf651a798920dcf6",
+  "notes": "Animated units & living portraits",
+  "releasedAt": "2026-12-29T10:06:36Z",
   "highlights": [
     {
-      "title": "Choose Your Path",
-      "desc": "Pick fights, elites, shops, events, campfires and mysteries between bosses."
+      "title": "Animated Units",
+      "desc": "Heroes and enemies now idle, attack, take hits and fall in battle."
     },
     {
-      "title": "Build Your Reels",
-      "desc": "Add a symbol after each win. Remove or upgrade symbols in shops and at campfires."
+      "title": "Living Portraits",
+      "desc": "Large hero portraits on card detail screens now move."
     },
     {
-      "title": "Hold & Nudge",
-      "desc": "Hold reels or nudge them one step to empower the heroes those spins summon."
+      "title": "Lucky Jackpots",
+      "desc": "Rare jackpot spins and mystery finds can turn a run around."
     }
   ]
 }
