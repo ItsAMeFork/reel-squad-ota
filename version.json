@@ -1,13 +1,13 @@
 {
-  "version": "12.5.0",
+  "version": "12.6.0",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.5.0/reel-squad-bundle-12.5.0.zip",
-  "sha256": "ab82df9e1ef94770a7cde3ac07335a5ecddb57af7820ae246cf9c27367d17506",
-  "notes": "Clearer start & simpler screens",
-  "releasedAt": "2026-12-29T13:40:15Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.0/reel-squad-bundle-12.6.0.zip",
+  "sha256": "fb1158541a66e624fadc5c7edfd82b64e01c3ead5ed8321af31b1ed7be55f284",
+  "notes": "Ascension tiers, daily seeded run and talent trees",
+  "releasedAt": "2026-12-29T17:50:55Z",
   "highlights": [
-    "Clear path cards: pick from 2–3 painted choices",
-    "Simpler battle screen with one clear goal",
-    "Systems unlock one at a time with short intros"
+    "Ascension I–X: harder tiers with star rewards and badges",
+    "Daily Run: one shared run each day with a world leaderboard",
+    "Talents: permanent upgrades for each class"
   ]
 }
