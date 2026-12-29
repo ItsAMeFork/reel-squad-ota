@@ -1,18 +1,22 @@
 {
-  "version": "12.2.11",
+  "version": "12.3.0",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.11/reel-squad-bundle-12.2.11.zip",
-  "sha256": "8281b2df451a381d841c33196f3d8f128f0aad0465526a2986329c415d67c13b",
-  "notes": "Quit button in Endless mode",
-  "releasedAt": "2026-12-29T03:22:35Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.3.0/reel-squad-bundle-12.3.0.zip",
+  "sha256": "ee1ad25113ce7e2ad5099be4a61efc49efc5e0a47b6e0712875b886f49473f9d",
+  "notes": "Run map, reel building, hold & nudge",
+  "releasedAt": "2026-12-29T09:30:43Z",
   "highlights": [
     {
-      "title": "End Endless Runs Anytime",
-      "desc": "Use END RUN to pause Endless mode and finish your run while keeping your rewards."
+      "title": "Choose Your Path",
+      "desc": "Pick fights, elites, shops, events, campfires and mysteries between bosses."
     },
     {
-      "title": "Pause Any Single-Player Run",
-      "desc": "Normal runs also have a pause button. Keep going or end the run and view your results."
+      "title": "Build Your Reels",
+      "desc": "Add a symbol after each win. Remove or upgrade symbols in shops and at campfires."
+    },
+    {
+      "title": "Hold & Nudge",
+      "desc": "Hold reels or nudge them one step to empower the heroes those spins summon."
     }
   ]
 }
