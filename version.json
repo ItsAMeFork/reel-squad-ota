@@ -1,13 +1,14 @@
 {
-  "version": "12.6.0",
+  "version": "12.6.1",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.0/reel-squad-bundle-12.6.0.zip",
-  "sha256": "fb1158541a66e624fadc5c7edfd82b64e01c3ead5ed8321af31b1ed7be55f284",
-  "notes": "Ascension tiers, daily seeded run and talent trees",
-  "releasedAt": "2026-12-29T17:50:55Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.1/reel-squad-bundle-12.6.1.zip",
+  "sha256": "5d20b73be69296bf0de63a62f554fbcebb40040757e3b9dbd28137053fbeea86",
+  "notes": "Clash Royale-style battle juice and counter-commitment balance",
+  "releasedAt": "2026-12-29T19:07:52Z",
   "highlights": [
-    "Ascension I–X: harder tiers with star rewards and badges",
-    "Daily Run: one shared run each day with a world leaderboard",
-    "Talents: permanent upgrades for each class"
+    "Clash Royale-style battle feel: squash & stretch, white hit flashes, knockback hops",
+    "Hit-stop on big hits, damage-scaled screen shake (Settings: Full/Low/Off)",
+    "Themed death debris and bouncy damage numbers",
+    "Balance: scattered reel pools that ignore counters hit weaker from wave 4"
   ]
 }
