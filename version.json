@@ -1,8 +1,26 @@
 {
-  "version": "12.2.9",
+  "version": "12.2.10",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.9/reel-squad-bundle-12.2.9.zip",
-  "sha256": "39c9180b108f8c802605f39fa6d013b7f0d8852af44b029cbf7e1afa79c3270b",
-  "notes": "On-device custom profiles, hero avatars, titles & P2P Friends list",
-  "releasedAt": "2026-12-29T01:25:59Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.10/reel-squad-bundle-12.2.10.zip",
+  "sha256": "b5cdb6615c98c12ac2914fefe27bdd28c59222d9a9a0f1d06f2909a4b19769b1",
+  "notes": "Startup auto-updates & What's New content screen",
+  "releasedAt": "2026-12-29T01:34:10Z",
+  "highlights": [
+    {
+      "title": "Startup Auto-Updates",
+      "desc": "The game checks for new content on launch and installs it for you."
+    },
+    {
+      "title": "What's New Screen",
+      "desc": "See fresh features and content right after each update."
+    },
+    {
+      "title": "On-Device Profiles & Hero Avatars",
+      "desc": "Custom name, hero portrait, title and frame, saved on your phone."
+    },
+    {
+      "title": "Friends List & Phone-to-Phone Sharing",
+      "desc": "Add friends with a Friend Card or live code; profiles travel with duels."
+    }
+  ]
 }
