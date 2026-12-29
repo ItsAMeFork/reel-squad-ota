@@ -1,8 +1,13 @@
 {
-  "version": "12.4.2",
+  "version": "12.5.0",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.4.2/reel-squad-bundle-12.4.2.zip",
-  "sha256": "f1337004c12ad45d93f2201ee6d2373d305515f631c131c05d013a64bc58b9cb",
-  "notes": "Cleaner nudge controls",
-  "releasedAt": "2026-12-29T13:05:02Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.5.0/reel-squad-bundle-12.5.0.zip",
+  "sha256": "ab82df9e1ef94770a7cde3ac07335a5ecddb57af7820ae246cf9c27367d17506",
+  "notes": "Clearer start & simpler screens",
+  "releasedAt": "2026-12-29T13:40:15Z",
+  "highlights": [
+    "Clear path cards: pick from 2–3 painted choices",
+    "Simpler battle screen with one clear goal",
+    "Systems unlock one at a time with short intros"
+  ]
 }
