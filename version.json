@@ -1,8 +1,8 @@
 {
-  "version": "12.4.0",
+  "version": "12.4.1",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.4.0/reel-squad-bundle-12.4.0.zip",
-  "sha256": "0e7cedde23972bf1679c44c8ec81436ad3af53579f646d0b51a6e1dca4869600",
-  "notes": "Formations, faction sets, rule-breaking bosses",
-  "releasedAt": "2026-12-29T11:33:03Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.4.1/reel-squad-bundle-12.4.1.zip",
+  "sha256": "c453c8fc9c26732a84a6bd1cf9b49fd5a35ec1333890e6382fb088324be2be71",
+  "notes": "Wave 2 balance & clearer boss intros",
+  "releasedAt": "2026-12-29T12:36:38Z"
 }
