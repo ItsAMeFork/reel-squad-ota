@@ -1,26 +1,18 @@
 {
-  "version": "12.2.10",
+  "version": "12.2.11",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.10/reel-squad-bundle-12.2.10.zip",
-  "sha256": "b5cdb6615c98c12ac2914fefe27bdd28c59222d9a9a0f1d06f2909a4b19769b1",
-  "notes": "Startup auto-updates & What's New content screen",
-  "releasedAt": "2026-12-29T01:34:10Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.11/reel-squad-bundle-12.2.11.zip",
+  "sha256": "8281b2df451a381d841c33196f3d8f128f0aad0465526a2986329c415d67c13b",
+  "notes": "Quit button in Endless mode",
+  "releasedAt": "2026-12-29T03:22:35Z",
   "highlights": [
     {
-      "title": "Startup Auto-Updates",
-      "desc": "The game checks for new content on launch and installs it for you."
+      "title": "End Endless Runs Anytime",
+      "desc": "Use END RUN to pause Endless mode and finish your run while keeping your rewards."
     },
     {
-      "title": "What's New Screen",
-      "desc": "See fresh features and content right after each update."
-    },
-    {
-      "title": "On-Device Profiles & Hero Avatars",
-      "desc": "Custom name, hero portrait, title and frame, saved on your phone."
-    },
-    {
-      "title": "Friends List & Phone-to-Phone Sharing",
-      "desc": "Add friends with a Friend Card or live code; profiles travel with duels."
+      "title": "Pause Any Single-Player Run",
+      "desc": "Normal runs also have a pause button. Keep going or end the run and view your results."
     }
   ]
 }
