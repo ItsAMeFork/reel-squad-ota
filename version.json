@@ -1,8 +1,8 @@
 {
-  "version": "12.2.8",
+  "version": "12.2.9",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.8/reel-squad-bundle-12.2.8.zip",
-  "sha256": "f17ae0b1608899ef5fe26a43b3e668de2f4fd7e17094d296d354612267bdd962",
-  "notes": "Live Cloudflare accounts, login-first flow & server-verified cards",
-  "releasedAt": "2026-12-29T01:01:49Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.9/reel-squad-bundle-12.2.9.zip",
+  "sha256": "39c9180b108f8c802605f39fa6d013b7f0d8852af44b029cbf7e1afa79c3270b",
+  "notes": "On-device custom profiles, hero avatars, titles & P2P Friends list",
+  "releasedAt": "2026-12-29T01:25:59Z"
 }
