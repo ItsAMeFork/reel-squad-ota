@@ -1,8 +1,8 @@
 {
-  "version": "12.2.6",
+  "version": "12.2.7",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.6/reel-squad-bundle-12.2.6.zip",
-  "sha256": "65ea3582228dba078fed101fba80baa4c9c8afa2e2d1fe3afdf0d68a937fe92d",
-  "notes": "Clean bottom-tab navigation, card-chest icons & 4-5 star rarity curve",
-  "releasedAt": "2026-12-28T23:29:35Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.2.7/reel-squad-bundle-12.2.7.zip",
+  "sha256": "3395f100b38e1908893739f9cf0271f02ef6f8799197cf1ce9f2596ead1471d7",
+  "notes": "Interactive hands-on spotlight tutorial",
+  "releasedAt": "2026-12-29T00:38:39Z"
 }
