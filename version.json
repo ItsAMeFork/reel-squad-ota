@@ -1,8 +1,8 @@
 {
-  "version": "12.4.1",
+  "version": "12.4.2",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.4.1/reel-squad-bundle-12.4.1.zip",
-  "sha256": "c453c8fc9c26732a84a6bd1cf9b49fd5a35ec1333890e6382fb088324be2be71",
-  "notes": "Wave 2 balance & clearer boss intros",
-  "releasedAt": "2026-12-29T12:36:38Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.4.2/reel-squad-bundle-12.4.2.zip",
+  "sha256": "f1337004c12ad45d93f2201ee6d2373d305515f631c131c05d013a64bc58b9cb",
+  "notes": "Cleaner nudge controls",
+  "releasedAt": "2026-12-29T13:05:02Z"
 }
