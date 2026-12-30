@@ -1,14 +1,12 @@
 {
-  "version": "12.6.1",
+  "version": "12.6.2",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.1/reel-squad-bundle-12.6.1.zip",
-  "sha256": "5d20b73be69296bf0de63a62f554fbcebb40040757e3b9dbd28137053fbeea86",
-  "notes": "Clash Royale-style battle juice and counter-commitment balance",
-  "releasedAt": "2026-12-29T19:07:52Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.2/reel-squad-bundle-12.6.2.zip",
+  "sha256": "08b2c9b63ac9f9d1599ab29091171f7ff76712b00394ef2c1951d53e2aa75565",
+  "notes": "Fix empty path screen soft-lock after Endless Cinder Dragon boss + map recovery safety net",
+  "releasedAt": "2026-12-30T02:19:38Z",
   "highlights": [
-    "Clash Royale-style battle feel: squash & stretch, white hit flashes, knockback hops",
-    "Hit-stop on big hits, damage-scaled screen shake (Settings: Full/Low/Off)",
-    "Themed death debris and bouncy damage numbers",
-    "Balance: scattered reel pools that ignore counters hit weaker from wave 4"
+    "Fixed: path choices sometimes did not appear after the Endless boss",
+    "In-progress stuck runs now resume cleanly into the next stage"
   ]
 }
