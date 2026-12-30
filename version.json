@@ -1,22 +1,18 @@
 {
-  "version": "12.6.4",
+  "version": "12.6.5",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.4/reel-squad-bundle-12.6.4.zip",
-  "sha256": "cd319424eccc26cf5553c7ed0406a0b63b5a9d412a5b77672665cb40e365e51c",
-  "notes": "1v1 Team Picker, Touch Spin Fix & Always Green-on-Left",
-  "releasedAt": "2026-12-30T17:52:18Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.5/reel-squad-bundle-12.6.5.zip",
+  "sha256": "dca9b121f18b355fa933a195850bdb019b86cbfc5deacfda0a9659f904bbac11",
+  "notes": "New name: Eclipse Legends (new eclipse title logo)",
+  "releasedAt": "2026-12-30T17:59:35Z",
   "highlights": [
     {
-      "title": "1v1 Team Picker",
-      "desc": "Pick any 6 of all 13 heroes right inside the 1v1 lobby before battle, with live opponent Ready status and synced 3-2-1 start."
+      "title": "New Name: Eclipse Legends",
+      "desc": "The game is now called Eclipse Legends, with a new eclipse title logo on the Home and sign-in screens."
     },
     {
-      "title": "1v1 Spin Fix",
-      "desc": "Fixed spinning on both Host & Guest phones, bumped prep time to 25s, and clearly show CLASH / LOCKED button states."
-    },
-    {
-      "title": "Always Green on Left",
-      "desc": "Both players now always see their own squad on the left in bright green and the opponent on the right in red, just like singleplayer."
+      "title": "Same Game, Same Progress",
+      "desc": "Your saves, account, friends and updates all carry over unchanged."
     }
   ]
 }
