@@ -1,22 +1,18 @@
 {
-  "version": "12.6.7",
+  "version": "12.6.8",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.7/reel-squad-bundle-12.6.7.zip",
-  "sha256": "002ad111b4d748ed040d10a79a1cd22a943a2f8c22167ebd465fb6a1b3ea5ac9",
-  "notes": "Reliable 1v1 Guest Code Join, Full-State Sync & Version Check",
-  "releasedAt": "2026-12-30T18:38:18Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.8/reel-squad-bundle-12.6.8.zip",
+  "sha256": "5722a69be2fdda2e8bcc11033e202d477926515b7625c2d83505b30a09f6f54c",
+  "notes": "Fix Host 1v1 Spin Lockout (Clock-Skew-Proof Prep Timer & Clean Match Entry)",
+  "releasedAt": "2026-12-30T19:10:13Z",
   "highlights": [
     {
-      "title": "Reliable 1v1 Code Join",
-      "desc": "Fixed joiners getting stuck on the room-code screen — both players now enter the Team Picker reliably from full server state, even after backgrounding or slow mobile networks."
+      "title": "Host & Guest 1v1 Spin Fix",
+      "desc": "Fixed host spin lockout caused by phone clock skew or reconnects — prep timers now sync using relative server time so both players can always spin."
     },
     {
-      "title": "Clear Joining & Cancel State",
-      "desc": "Shows a live Joining… status with a working Cancel button and clear error recovery if a code is wrong or times out."
-    },
-    {
-      "title": "Version Match Check",
-      "desc": "Automatically detects older game versions when joining a 1v1 room and prompts Update Now to fetch the latest update."
+      "title": "Clean Match Entry",
+      "desc": "Clears any lingering single-player popups and hides lobby overlays immediately when Round 1 starts via Room Code, Friend Duel, or Rematch."
     }
   ]
 }
