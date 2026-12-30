@@ -1,18 +1,22 @@
 {
-  "version": "12.6.8",
+  "version": "12.6.9",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.8/reel-squad-bundle-12.6.8.zip",
-  "sha256": "5722a69be2fdda2e8bcc11033e202d477926515b7625c2d83505b30a09f6f54c",
-  "notes": "Fix Host 1v1 Spin Lockout (Clock-Skew-Proof Prep Timer & Clean Match Entry)",
-  "releasedAt": "2026-12-30T19:10:13Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.9/reel-squad-bundle-12.6.9.zip",
+  "sha256": "6cfd9089602f61d8d2764a512da26520b69a3a527834f4db0bff83b2cecc88a9",
+  "notes": "Fix 1v1 Hero Fusions/Upgrades, Next Round Auto-Advance, Auto-Squad on Timeout & Version Labels",
+  "releasedAt": "2026-12-30T19:49:55Z",
   "highlights": [
     {
-      "title": "Host & Guest 1v1 Spin Fix",
-      "desc": "Fixed host spin lockout caused by phone clock skew or reconnects — prep timers now sync using relative server time so both players can always spin."
+      "title": "1v1 Hero Fusions & Upgrades Fixed",
+      "desc": "Hybrid Fusions, Mythic pulls, and in-match hero Merge/Upgrade (Tier II & III) now sync cleanly into every 1v1 clash for both Host and Guest."
     },
     {
-      "title": "Clean Match Entry",
-      "desc": "Clears any lingering single-player popups and hides lobby overlays immediately when Round 1 starts via Room Code, Friend Duel, or Rematch."
+      "title": "No More Stuck Next Round",
+      "desc": "Next Round now shows a live waiting/countdown state and auto-advances if a peer is slow or backgrounded, with HTTP fallback recovery."
+    },
+    {
+      "title": "Auto-Built Squad & Version Labels",
+      "desc": "Timing out without spinning now builds a real squad with fusions, and v12.6.9 is visible on the title screen and 1v1 room with Update Required alerts."
     }
   ]
 }
