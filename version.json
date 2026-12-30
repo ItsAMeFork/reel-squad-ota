@@ -1,12 +1,22 @@
 {
-  "version": "12.6.2",
+  "version": "12.6.3",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.2/reel-squad-bundle-12.6.2.zip",
-  "sha256": "08b2c9b63ac9f9d1599ab29091171f7ff76712b00394ef2c1951d53e2aa75565",
-  "notes": "Fix empty path screen soft-lock after Endless Cinder Dragon boss + map recovery safety net",
-  "releasedAt": "2026-12-30T02:19:38Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.3/reel-squad-bundle-12.6.3.zip",
+  "sha256": "9fc03174d38f009b0d484cf383fbb29baec6854c16f68b501beb249a7dd81f11",
+  "notes": "Reliable 1v1 multiplayer relay + simple Friends list, online status & 1-tap Duel invites",
+  "releasedAt": "2026-12-30T17:05:26Z",
   "highlights": [
-    "Fixed: path choices sometimes did not appear after the Endless boss",
-    "In-progress stuck runs now resume cleanly into the next stage"
+    {
+      "title": "Reliable 1v1 Multiplayer",
+      "desc": "Powered by our dedicated Cloudflare relay — works across Wi-Fi and mobile data with auto-reconnect and clear status"
+    },
+    {
+      "title": "Dead-Simple Friends",
+      "desc": "Add friends by username, 6-letter Friend Code, or share link, and see who is ONLINE"
+    },
+    {
+      "title": "1-Tap Friend Duels",
+      "desc": "Tap DUEL on a friend to send an instant in-app invite — they tap ACCEPT to join with no room codes needed"
+    }
   ]
 }
