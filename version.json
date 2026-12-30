@@ -1,18 +1,14 @@
 {
-  "version": "12.6.5",
+  "version": "12.6.6",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.5/reel-squad-bundle-12.6.5.zip",
-  "sha256": "dca9b121f18b355fa933a195850bdb019b86cbfc5deacfda0a9659f904bbac11",
-  "notes": "New name: Eclipse Legends (new eclipse title logo)",
-  "releasedAt": "2026-12-30T17:59:35Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.6/reel-squad-bundle-12.6.6.zip",
+  "sha256": "718410152899ce86d7cdee2c56aba8de20406fb3caee069c28dceaa91f6b4dca",
+  "notes": "Eclipse Legends friend invites now use the ForkMaestro website",
+  "releasedAt": "2026-12-30T18:16:47Z",
   "highlights": [
     {
-      "title": "New Name: Eclipse Legends",
-      "desc": "The game is now called Eclipse Legends, with a new eclipse title logo on the Home and sign-in screens."
-    },
-    {
-      "title": "Same Game, Same Progress",
-      "desc": "Your saves, account, friends and updates all carry over unchanged."
+      "title": "Updated Friend Links",
+      "desc": "Shared friend invites now lead friends to the Eclipse Legends page."
     }
   ]
 }
