@@ -1,14 +1,22 @@
 {
-  "version": "12.6.6",
+  "version": "12.6.7",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.6/reel-squad-bundle-12.6.6.zip",
-  "sha256": "718410152899ce86d7cdee2c56aba8de20406fb3caee069c28dceaa91f6b4dca",
-  "notes": "Eclipse Legends friend invites now use the ForkMaestro website",
-  "releasedAt": "2026-12-30T18:16:47Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.7/reel-squad-bundle-12.6.7.zip",
+  "sha256": "002ad111b4d748ed040d10a79a1cd22a943a2f8c22167ebd465fb6a1b3ea5ac9",
+  "notes": "Reliable 1v1 Guest Code Join, Full-State Sync & Version Check",
+  "releasedAt": "2026-12-30T18:38:18Z",
   "highlights": [
     {
-      "title": "Updated Friend Links",
-      "desc": "Shared friend invites now lead friends to the Eclipse Legends page."
+      "title": "Reliable 1v1 Code Join",
+      "desc": "Fixed joiners getting stuck on the room-code screen — both players now enter the Team Picker reliably from full server state, even after backgrounding or slow mobile networks."
+    },
+    {
+      "title": "Clear Joining & Cancel State",
+      "desc": "Shows a live Joining… status with a working Cancel button and clear error recovery if a code is wrong or times out."
+    },
+    {
+      "title": "Version Match Check",
+      "desc": "Automatically detects older game versions when joining a 1v1 room and prompts Update Now to fetch the latest update."
     }
   ]
 }
