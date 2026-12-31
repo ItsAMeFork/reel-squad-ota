@@ -1,18 +1,18 @@
 {
-  "version": "12.7.0",
+  "version": "12.7.1",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.0/reel-squad-bundle-12.7.0.zip",
-  "sha256": "adc5a53173ab1acbc67cf27a138e04dccea2322d0a52662e2f377a43b5967c13",
-  "notes": "Account deletion: Settings > Delete account (type DELETE to confirm), plus a web deletion code for forkmaestro.com/eclipse-legends/delete-account",
-  "releasedAt": "2026-12-31T01:17:31Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.1/reel-squad-bundle-12.7.1.zip",
+  "sha256": "21f07122f2d09f8f564f9c8799e042169130cb80db4d6ed8b17be0cdc877aa40",
+  "notes": "1v1 wheel reliability & watchdog fix, cross-version 1v1 compatibility, client VS telemetry, and full background pause + audio silence when minimized or locked.",
+  "releasedAt": "2026-12-31T15:46:18Z",
   "highlights": [
     {
-      "title": "Delete Your Account In Settings",
-      "desc": "Settings now has Delete account. It explains what is removed, asks you to type DELETE, then deletes your online account, profile, friends, invites, scores and cards and resets this device."
+      "title": "1v1 Wheel & Sync Reliability",
+      "desc": "Added automatic countdown/prep HTTP sync fallback, WebSocket keepalive watchdog, and an automatic reel recovery watchdog so your wheel always appears and stays interactive in every round."
     },
     {
-      "title": "Web Deletion Code",
-      "desc": "Settings > Web deletion code shows your friend code and a one-time code you can use to delete your account from the web, even without the app open."
+      "title": "Background Pause & Silent Lock Screen",
+      "desc": "Game now pauses timers in single-player and silences all music and SFX immediately when you switch apps or lock your phone, resuming cleanly with no audio bursts or timer skips."
     }
   ]
 }
