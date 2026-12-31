@@ -1,18 +1,22 @@
 {
-  "version": "12.7.1",
+  "version": "12.7.2",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.1/reel-squad-bundle-12.7.1.zip",
-  "sha256": "21f07122f2d09f8f564f9c8799e042169130cb80db4d6ed8b17be0cdc877aa40",
-  "notes": "1v1 wheel reliability & watchdog fix, cross-version 1v1 compatibility, client VS telemetry, and full background pause + audio silence when minimized or locked.",
-  "releasedAt": "2026-12-31T15:46:18Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.2/reel-squad-bundle-12.7.2.zip",
+  "sha256": "c483532e921a7c7f5a99a35bcfc20e2e912d46ae29d608f14f5bd07a211fdb54",
+  "notes": "Clearer screens for new players, 1v1 comeback swaps, and story card rewards.",
+  "releasedAt": "2026-12-31T16:25:29Z",
   "highlights": [
     {
-      "title": "1v1 Wheel & Sync Reliability",
-      "desc": "Added automatic countdown/prep HTTP sync fallback, WebSocket keepalive watchdog, and an automatic reel recovery watchdog so your wheel always appears and stays interactive in every round."
+      "title": "Clearer screens",
+      "desc": "Labels, hints and objectives so each screen explains itself."
     },
     {
-      "title": "Background Pause & Silent Lock Screen",
-      "desc": "Game now pauses timers in single-player and silences all music and SFX immediately when you switch apps or lock your phone, resuming cleanly with no audio bursts or timer skips."
+      "title": "1v1 Comeback Swap",
+      "desc": "After losing a round, swap up to 2 cards before the next one."
+    },
+    {
+      "title": "Story card rewards",
+      "desc": "First clears grant 1-star cards. Finish the story to collect every base card."
     }
   ]
 }
