@@ -1,22 +1,18 @@
 {
-  "version": "12.6.9",
+  "version": "12.7.0",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.6.9/reel-squad-bundle-12.6.9.zip",
-  "sha256": "6cfd9089602f61d8d2764a512da26520b69a3a527834f4db0bff83b2cecc88a9",
-  "notes": "Fix 1v1 Hero Fusions/Upgrades, Next Round Auto-Advance, Auto-Squad on Timeout & Version Labels",
-  "releasedAt": "2026-12-30T19:49:55Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.0/reel-squad-bundle-12.7.0.zip",
+  "sha256": "adc5a53173ab1acbc67cf27a138e04dccea2322d0a52662e2f377a43b5967c13",
+  "notes": "Account deletion: Settings > Delete account (type DELETE to confirm), plus a web deletion code for forkmaestro.com/eclipse-legends/delete-account",
+  "releasedAt": "2026-12-31T01:17:31Z",
   "highlights": [
     {
-      "title": "1v1 Hero Fusions & Upgrades Fixed",
-      "desc": "Hybrid Fusions, Mythic pulls, and in-match hero Merge/Upgrade (Tier II & III) now sync cleanly into every 1v1 clash for both Host and Guest."
+      "title": "Delete Your Account In Settings",
+      "desc": "Settings now has Delete account. It explains what is removed, asks you to type DELETE, then deletes your online account, profile, friends, invites, scores and cards and resets this device."
     },
     {
-      "title": "No More Stuck Next Round",
-      "desc": "Next Round now shows a live waiting/countdown state and auto-advances if a peer is slow or backgrounded, with HTTP fallback recovery."
-    },
-    {
-      "title": "Auto-Built Squad & Version Labels",
-      "desc": "Timing out without spinning now builds a real squad with fusions, and v12.6.9 is visible on the title screen and 1v1 room with Update Required alerts."
+      "title": "Web Deletion Code",
+      "desc": "Settings > Web deletion code shows your friend code and a one-time code you can use to delete your account from the web, even without the app open."
     }
   ]
 }
