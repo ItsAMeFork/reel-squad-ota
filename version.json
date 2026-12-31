@@ -1,22 +1,22 @@
 {
-  "version": "12.7.3",
+  "version": "12.7.4",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.3/reel-squad-bundle-12.7.3.zip",
-  "sha256": "133ba8eeb30a7c6c0698cd5ca6571dd1a3ed91ef45061664200f2869efd91e12",
-  "notes": "New-player welcome, clearer 1v1 options and unlocks, simpler defeat and draft screens, and server-checked comeback swaps.",
-  "releasedAt": "2026-12-31T16:41:12Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.4/reel-squad-bundle-12.7.4.zip",
+  "sha256": "d466c3547588e2739d1bd9dfb1c6412b7a7cb29d00dceadd12e64873c449ac41",
+  "notes": "Big battle moments now leave impact marks: crits, ability hits, kills, jackpots and boss slams flash the unit, pulse the arena light, crack or scorch the ground, and add a short sound drop. Ground and air hits look different, and blessed units glow gold.",
+  "releasedAt": "2026-12-31T20:34:22Z",
   "highlights": [
     {
-      "title": "Easier to understand",
-      "desc": "1v1 options, locked cards, ranks and map paths now explain themselves."
+      "title": "Impact marks",
+      "desc": "Crits, kills, abilities and boss slams crack or scorch the arena floor."
     },
     {
-      "title": "Simpler screens",
-      "desc": "A short defeat summary and a cleaner symbol draft."
+      "title": "Hit feedback",
+      "desc": "Big hits flash the light, mark the unit and add a short sound drop."
     },
     {
-      "title": "Fairer comeback swaps",
-      "desc": "1v1 swaps check your synced card collection."
+      "title": "Ground vs air",
+      "desc": "Melee hits crack the ground; ranged hits burst in the air."
     }
   ]
 }
