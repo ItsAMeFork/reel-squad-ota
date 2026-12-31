@@ -1,22 +1,22 @@
 {
-  "version": "12.7.2",
+  "version": "12.7.3",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.2/reel-squad-bundle-12.7.2.zip",
-  "sha256": "c483532e921a7c7f5a99a35bcfc20e2e912d46ae29d608f14f5bd07a211fdb54",
-  "notes": "Clearer screens for new players, 1v1 comeback swaps, and story card rewards.",
-  "releasedAt": "2026-12-31T16:25:29Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.3/reel-squad-bundle-12.7.3.zip",
+  "sha256": "133ba8eeb30a7c6c0698cd5ca6571dd1a3ed91ef45061664200f2869efd91e12",
+  "notes": "New-player welcome, clearer 1v1 options and unlocks, simpler defeat and draft screens, and server-checked comeback swaps.",
+  "releasedAt": "2026-12-31T16:41:12Z",
   "highlights": [
     {
-      "title": "Clearer screens",
-      "desc": "Labels, hints and objectives so each screen explains itself."
+      "title": "Easier to understand",
+      "desc": "1v1 options, locked cards, ranks and map paths now explain themselves."
     },
     {
-      "title": "1v1 Comeback Swap",
-      "desc": "After losing a round, swap up to 2 cards before the next one."
+      "title": "Simpler screens",
+      "desc": "A short defeat summary and a cleaner symbol draft."
     },
     {
-      "title": "Story card rewards",
-      "desc": "First clears grant 1-star cards. Finish the story to collect every base card."
+      "title": "Fairer comeback swaps",
+      "desc": "1v1 swaps check your synced card collection."
     }
   ]
 }
