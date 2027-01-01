@@ -1,13 +1,13 @@
 {
-  "version": "12.7.7",
+  "version": "12.7.8",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.7/reel-squad-bundle-12.7.7.zip",
-  "sha256": "19ed50433442202eea4c51f05e9727a1395136b4967d9ca068bd06c3fb32adfb",
-  "notes": "Arena floors are zoned: worn and scuffed in the middle where fights happen, painted rubble, bones, banners, braziers and urns at the edges, and a darker, hazier back edge for depth. Each arena gets its own set of edge details.",
-  "releasedAt": "2027-01-01T14:22:05Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.8/reel-squad-bundle-12.7.8.zip",
+  "sha256": "9593085b385ea1244cdcbb2db1816ef170257c64cf288eeb0bc6d1d7303f6e9f",
+  "notes": "Clearer chapter rewards and wave enemies: the home chapter card shows larger portraits of the selected chapter's first-clear reward. Each wave now has a larger painted enemy icon, and the first time you meet an enemy type a short tip explains it and shows which heroes counter it.",
+  "releasedAt": "2027-01-01T14:44:15Z",
   "highlights": [
-    "Arena floor zoning",
-    "Worn battle-scarred middle",
-    "Painted edge details per arena"
+    "Clearer chapter reward portraits",
+    "Painted wave enemy icons",
+    "First-encounter tips with counter heroes"
   ]
 }
