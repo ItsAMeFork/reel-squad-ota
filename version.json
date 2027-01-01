@@ -1,13 +1,14 @@
 {
-  "version": "12.7.8",
+  "version": "12.7.9",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.8/reel-squad-bundle-12.7.8.zip",
-  "sha256": "9593085b385ea1244cdcbb2db1816ef170257c64cf288eeb0bc6d1d7303f6e9f",
-  "notes": "Clearer chapter rewards and wave enemies: the home chapter card shows larger portraits of the selected chapter's first-clear reward. Each wave now has a larger painted enemy icon, and the first time you meet an enemy type a short tip explains it and shows which heroes counter it.",
-  "releasedAt": "2027-01-01T14:44:15Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.9/reel-squad-bundle-12.7.9.zip",
+  "sha256": "c302a018aa34c6303557edc1990188513126a514e646203f7c2bf1cfb81345ed",
+  "notes": "Clearer enemy tips, more visible battle-worn arena floors, brighter abyss details, a simpler Social screen with optional match settings, and punchier melee attacks.",
+  "releasedAt": "2027-01-01T15:04:03Z",
   "highlights": [
-    "Clearer chapter reward portraits",
-    "Painted wave enemy icons",
-    "First-encounter tips with counter heroes"
+    "Simpler Social screen",
+    "Punchier melee attacks",
+    "More visible arena details",
+    "Clearer counter-hero names"
   ]
 }
