@@ -1,8 +1,8 @@
 {
-  "version": "12.7.32",
+  "version": "12.7.33",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.32/reel-squad-bundle-12.7.32.zip",
-  "sha256": "0b61fde073f1b832a5e1b0f8cfbca1b52f4206f6551f371e2506f88cd6cb8d6c",
-  "notes": "Poison attacks now splash green venom on the unit and leave a glowing puddle on the ground. Shadow attacks leave dark claw marks and a crimson sigil, and boss shadow slams mark the ground too.",
-  "releasedAt": "2027-01-01T21:31:05Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.33/reel-squad-bundle-12.7.33.zip",
+  "sha256": "91d316be0aedf887e90900c3418e6381a873431a249a2ec5dc660690bde7e839",
+  "notes": "The chapter picker now shows each chapter on its own painted arena art, with larger reward portraits and hero names. The selected chapter has a gold frame, and the rows slide in one after another.",
+  "releasedAt": "2027-01-01T21:41:24Z"
 }
