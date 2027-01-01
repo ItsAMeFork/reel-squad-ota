@@ -1,11 +1,11 @@
 {
-  "version": "12.7.25",
+  "version": "12.7.26",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.25/reel-squad-bundle-12.7.25.zip",
-  "sha256": "dc9f12535d23cdb31c1bb2bc71b804e31432ab1988fc8daf417d4e794785076d",
-  "notes": "Battle banners and combo notices now use painted ribbons, with larger combo text.",
-  "releasedAt": "2027-01-01T20:29:50Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.26/reel-squad-bundle-12.7.26.zip",
+  "sha256": "d0998325c96a63230df1e184b7691a3ec12b6bc8b176f1ac9a5d31109176e668",
+  "notes": "Frost golems, mages, clerics and vampires now leave distinct painted remains.",
+  "releasedAt": "2027-01-01T20:36:26Z",
   "highlights": [
-    "Painted battle banners and easier-to-read combo notices"
+    "More distinct remains for frost golems, mages, clerics and vampires"
   ]
 }
