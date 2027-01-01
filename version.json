@@ -1,8 +1,8 @@
 {
-  "version": "12.7.40",
+  "version": "12.7.41",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.40/reel-squad-bundle-12.7.40.zip",
-  "sha256": "d0937c6af345e6ba4e38d8e2e2bb9b32f1539df33d5c21144d73671160dbd396",
-  "notes": "More abilities now mark affected units, light the arena and leave marks on the floor. Healing and shields add golden seals.",
-  "releasedAt": "2027-01-01T23:47:38Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.41/reel-squad-bundle-12.7.41.zip",
+  "sha256": "407b6f957bb8a8699fe81eb915703d998f9a9911eabe5db78c324073f4adde23",
+  "notes": "Units glow blue while charging and show a gold seal when their signature ability is ready.",
+  "releasedAt": "2027-01-01T23:56:55Z"
 }
