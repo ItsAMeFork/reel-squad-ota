@@ -1,8 +1,8 @@
 {
-  "version": "12.7.39",
+  "version": "12.7.40",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.39/reel-squad-bundle-12.7.39.zip",
-  "sha256": "f9c3947b5cdedecc8665f3fbf7fe8b8001e7a2a4d69e9acdb2e5bf4de951cab1",
-  "notes": "Ranged units, totems and enemies attacking the Sanctum now wind up, strike and recover with clearer attack poses.",
-  "releasedAt": "2027-01-01T23:40:42Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.40/reel-squad-bundle-12.7.40.zip",
+  "sha256": "d0937c6af345e6ba4e38d8e2e2bb9b32f1539df33d5c21144d73671160dbd396",
+  "notes": "More abilities now mark affected units, light the arena and leave marks on the floor. Healing and shields add golden seals.",
+  "releasedAt": "2027-01-01T23:47:38Z"
 }
