@@ -1,22 +1,18 @@
 {
-  "version": "12.7.4",
+  "version": "12.7.5",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.4/reel-squad-bundle-12.7.4.zip",
-  "sha256": "d466c3547588e2739d1bd9dfb1c6412b7a7cb29d00dceadd12e64873c449ac41",
-  "notes": "Big battle moments now leave impact marks: crits, ability hits, kills, jackpots and boss slams flash the unit, pulse the arena light, crack or scorch the ground, and add a short sound drop. Ground and air hits look different, and blessed units glow gold.",
-  "releasedAt": "2026-12-31T20:34:22Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.5/reel-squad-bundle-12.7.5.zip",
+  "sha256": "c3d99a0f6a1f27a1c76f35c709823c6ff6308b011a2303374918f1767d94c1a9",
+  "notes": "Menus, battles, shops and dialogs now use painted frames and ornate buttons with gold and bronze trim.",
+  "releasedAt": "2027-01-01T00:29:19Z",
   "highlights": [
     {
-      "title": "Impact marks",
-      "desc": "Crits, kills, abilities and boss slams crack or scorch the arena floor."
+      "title": "Painted interface",
+      "desc": "Panels, cards and dialogs now have dark painted frames with gold trim."
     },
     {
-      "title": "Hit feedback",
-      "desc": "Big hits flash the light, mark the unit and add a short sound drop."
-    },
-    {
-      "title": "Ground vs air",
-      "desc": "Melee hits crack the ground; ranged hits burst in the air."
+      "title": "Ornate buttons and bars",
+      "desc": "Buttons, navigation, health and progress bars use matching game art."
     }
   ]
 }
