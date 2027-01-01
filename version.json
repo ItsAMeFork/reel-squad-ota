@@ -1,11 +1,11 @@
 {
-  "version": "12.7.28",
+  "version": "12.7.29",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.28/reel-squad-bundle-12.7.28.zip",
-  "sha256": "e7a0ae1b37c7d9d87d264ce02d107c4a11b7a5ba55378cadf639693d05d31d79",
-  "notes": "Frost and storm attacks now leave matching marks on units, light and the arena floor.",
-  "releasedAt": "2027-01-01T20:53:53Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.29/reel-squad-bundle-12.7.29.zip",
+  "sha256": "6963859f840285fe58c112f8ca7f7109e4e1dfe3ed280c3c2111256874d6a63f",
+  "notes": "Bounties now show larger objectives alongside progress, with painted emblems and an animated reward claim.",
+  "releasedAt": "2027-01-01T21:04:31Z",
   "highlights": [
-    "Distinct frost and storm impact marks"
+    "Clearer painted Bounties and animated claims"
   ]
 }
