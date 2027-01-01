@@ -1,8 +1,8 @@
 {
-  "version": "12.7.35",
+  "version": "12.7.36",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.35/reel-squad-bundle-12.7.35.zip",
-  "sha256": "6b9f98d69fab45586d5b2980cb09904e779b99b4866d8d3e5551843f42e3597c",
-  "notes": "Emoji across the deck, talents, run end, skill cards, path choices and the 1v1 room are replaced with painted game icons, including locks, crossed blades and the options gear.",
-  "releasedAt": "2027-01-01T22:05:37Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.36/reel-squad-bundle-12.7.36.zip",
+  "sha256": "f4f7a849edc7eb7c8118b6fa70cd18342880349227646c93a493672dfcd4ef04",
+  "notes": "The last emoji and text symbols in the interface are now painted game art: the tutorial hand is a painted gauntlet, the welcome dialog and labels use painted icons, and locked heroes and talents show a brass padlock.",
+  "releasedAt": "2027-01-01T22:59:25Z"
 }
