@@ -1,11 +1,11 @@
 {
-  "version": "12.7.23",
+  "version": "12.7.24",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.23/reel-squad-bundle-12.7.23.zip",
-  "sha256": "47332f1547c898fd11343f4db532fd211e1794e19e416da6fb1914998d69e2fe",
-  "notes": "Storm Paladin's cloth beneath the axe shaft is now fully painted.",
-  "releasedAt": "2027-01-01T20:14:12Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.24/reel-squad-bundle-12.7.24.zip",
+  "sha256": "685e56b4f3af2ec3eab8119fc4be4b786ed3848f8461743e84cf7e6d8fdbd9d0",
+  "notes": "Floor cracks, frost and jackpot seals now use painted artwork.",
+  "releasedAt": "2027-01-01T20:22:22Z",
   "highlights": [
-    "Storm Paladin: cleaner painted cloth when swinging the axe"
+    "Painted arena marks: new cracks, frost and golden jackpot seals"
   ]
 }
