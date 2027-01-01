@@ -1,8 +1,8 @@
 {
-  "version": "12.7.37",
+  "version": "12.7.38",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.37/reel-squad-bundle-12.7.37.zip",
-  "sha256": "62bc9f39511610a3313a15313fe53d9b03674c457d39691975a5ecd561367dc8",
-  "notes": "Fixed skill-card name/stat overlap on all 18 skills at 360px and 320px, made 1v1 Match Options fit cleanly at 320px width, and fixed Match Options buttons (DONE, SWITCH, COPY, LEAVE ROOM) so they respond to taps while empty-panel taps keep the dialog open.",
-  "releasedAt": "2027-01-01T23:19:42Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.38/reel-squad-bundle-12.7.38.zip",
+  "sha256": "ce931c6c8f8bc65377bb357d54d7d4095f279e462fc4e4437568bbe22868f478",
+  "notes": "Huge hits now drop briefly into a muffled beat before music and sound return to normal.",
+  "releasedAt": "2027-01-01T23:33:30Z"
 }
