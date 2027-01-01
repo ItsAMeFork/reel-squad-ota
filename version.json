@@ -1,11 +1,8 @@
 {
-  "version": "12.7.31",
+  "version": "12.7.32",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.31/reel-squad-bundle-12.7.31.zip",
-  "sha256": "f434fe5b5c7083d2df4efd15720e5cc31515039fc793ede06a21794f213d9c7e",
-  "notes": "Daily Run now shows today's modifier on a painted arena banner, counts down to the next challenge, and keeps the Bounties and Daily tabs.",
-  "releasedAt": "2027-01-01T21:21:00Z",
-  "highlights": [
-    "See today's Daily Run modifier before playing"
-  ]
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.32/reel-squad-bundle-12.7.32.zip",
+  "sha256": "0b61fde073f1b832a5e1b0f8cfbca1b52f4206f6551f371e2506f88cd6cb8d6c",
+  "notes": "Poison attacks now splash green venom on the unit and leave a glowing puddle on the ground. Shadow attacks leave dark claw marks and a crimson sigil, and boss shadow slams mark the ground too.",
+  "releasedAt": "2027-01-01T21:31:05Z"
 }
