@@ -1,11 +1,11 @@
 {
-  "version": "12.7.16",
+  "version": "12.7.17",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.16/reel-squad-bundle-12.7.16.zip",
-  "sha256": "b4b2317d8eecdf56a3ddcf8beb8f3813ba44fab073b842d55ac8805870cf6943",
-  "notes": "Big ranged hits now create a painted burst of sparks and air at the struck unit.",
-  "releasedAt": "2027-01-01T19:06:01Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.17/reel-squad-bundle-12.7.17.zip",
+  "sha256": "658bd615527f8e8e5f2b775ceced19c499dba57a3c7f1924f23ca79e74889b06",
+  "notes": "Your friend code and friends list now refresh reliably, even when the game is already syncing.",
+  "releasedAt": "2027-01-01T19:13:25Z",
   "highlights": [
-    "Painted bursts for big ranged hits"
+    "More reliable friends and friend code updates"
   ]
 }
