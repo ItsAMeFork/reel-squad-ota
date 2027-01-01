@@ -1,13 +1,13 @@
 {
-  "version": "12.7.10",
+  "version": "12.7.11",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.10/reel-squad-bundle-12.7.10.zip",
-  "sha256": "a6460c626b666e3613c2b97352bd1e6ace3997a8e291383de21939e9a227350e",
-  "notes": "Worn arena middles now blend as soft scuffed paving instead of a dirt rectangle. Abyss edge props stay on screen on tall phones. Deck active squad no longer overlaps the last card.",
-  "releasedAt": "2027-01-01T15:42:31Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.11/reel-squad-bundle-12.7.11.zip",
+  "sha256": "aaecfd40074b7a931b9306112c373dc4fd6d6bc4044c498b70881a8815ac2489",
+  "notes": "Deck grid scales to the screen on every phone ratio, arena wear is a bit more visible without a patch, melee heroes wind up with separate torso, weapon arm and legs.",
+  "releasedAt": "2027-01-01T16:13:19Z",
   "highlights": [
-    "Arena floors — worn middles blend into the paving",
-    "Abyss edges — side props stay fully on screen",
-    "Squad deck — active squad panel no longer overlaps"
+    "Deck grid fills the screen",
+    "Arena wear a bit clearer",
+    "Per-part melee wind-up"
   ]
 }
