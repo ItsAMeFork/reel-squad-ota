@@ -1,11 +1,11 @@
 {
-  "version": "12.7.26",
+  "version": "12.7.27",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.26/reel-squad-bundle-12.7.26.zip",
-  "sha256": "d0998325c96a63230df1e184b7691a3ec12b6bc8b176f1ac9a5d31109176e668",
-  "notes": "Frost golems, mages, clerics and vampires now leave distinct painted remains.",
-  "releasedAt": "2027-01-01T20:36:26Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.27/reel-squad-bundle-12.7.27.zip",
+  "sha256": "3190870b093cc44ab717fc8dcd67c42fe5368ac05d90dc8331a533943dafa2fa",
+  "notes": "Healing numbers and status labels now keep clear of health bars and each other.",
+  "releasedAt": "2027-01-01T20:45:16Z",
   "highlights": [
-    "More distinct remains for frost golems, mages, clerics and vampires"
+    "Clearer healing numbers and status labels"
   ]
 }
