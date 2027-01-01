@@ -1,11 +1,11 @@
 {
-  "version": "12.7.18",
+  "version": "12.7.19",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.18/reel-squad-bundle-12.7.18.zip",
-  "sha256": "bfb1be318153db80bf3a2945de844d06e69cdf0dae3c679a03c9b8d26dc398b4",
-  "notes": "Damage numbers are easier to read. Rapid hits on the same unit combine, and critical hits stand out more clearly.",
-  "releasedAt": "2027-01-01T19:25:13Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.19/reel-squad-bundle-12.7.19.zip",
+  "sha256": "c838d3760897309369e2e96d5a060f5afce836c89e65e5ebd7fb300ee24e7463",
+  "notes": "Defeated slimes, orcs, archers and shield units now leave their own painted remains.",
+  "releasedAt": "2027-01-01T19:32:48Z",
   "highlights": [
-    "Clearer damage numbers and critical hits"
+    "More varied remains for defeated units"
   ]
 }
