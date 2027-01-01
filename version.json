@@ -1,11 +1,11 @@
 {
-  "version": "12.7.24",
+  "version": "12.7.25",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.24/reel-squad-bundle-12.7.24.zip",
-  "sha256": "685e56b4f3af2ec3eab8119fc4be4b786ed3848f8461743e84cf7e6d8fdbd9d0",
-  "notes": "Floor cracks, frost and jackpot seals now use painted artwork.",
-  "releasedAt": "2027-01-01T20:22:22Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.25/reel-squad-bundle-12.7.25.zip",
+  "sha256": "dc9f12535d23cdb31c1bb2bc71b804e31432ab1988fc8daf417d4e794785076d",
+  "notes": "Battle banners and combo notices now use painted ribbons, with larger combo text.",
+  "releasedAt": "2027-01-01T20:29:50Z",
   "highlights": [
-    "Painted arena marks: new cracks, frost and golden jackpot seals"
+    "Painted battle banners and easier-to-read combo notices"
   ]
 }
