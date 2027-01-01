@@ -1,11 +1,11 @@
 {
-  "version": "12.7.29",
+  "version": "12.7.30",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.29/reel-squad-bundle-12.7.29.zip",
-  "sha256": "6963859f840285fe58c112f8ca7f7109e4e1dfe3ed280c3c2111256874d6a63f",
-  "notes": "Bounties now show larger objectives alongside progress, with painted emblems and an animated reward claim.",
-  "releasedAt": "2027-01-01T21:04:31Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.30/reel-squad-bundle-12.7.30.zip",
+  "sha256": "156e9da9b24b91855aff640084a1cc0eb5a6fba2d5960bd4f39a73ad8871b65c",
+  "notes": "The locked Daily Run screen now clearly shows its three unlock goals with painted icons and a button back to Battle.",
+  "releasedAt": "2027-01-01T21:12:12Z",
   "highlights": [
-    "Clearer painted Bounties and animated claims"
+    "Clearer Daily Run unlock screen"
   ]
 }
