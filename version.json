@@ -1,13 +1,13 @@
 {
-  "version": "12.7.6",
+  "version": "12.7.7",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.6/reel-squad-bundle-12.7.6.zip",
-  "sha256": "d310bf8ad8ad5e577589938144e96d7f0f7287b8e92aad4147ab8484fdb590c8",
-  "notes": "UI transitions and haptics: tab switches slide in the direction of the tab with staggered cards, screen changes use a short dark painted vignette wipe, panels pop in and out, buttons squash and bounce on press, rewards pop. Haptics on taps, tabs, spins, reel stops, big hits, jackpots, victory and defeat, with a HAPTICS on/off toggle in Settings.",
-  "releasedAt": "2027-01-01T01:19:13Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.7/reel-squad-bundle-12.7.7.zip",
+  "sha256": "19ed50433442202eea4c51f05e9727a1395136b4967d9ca068bd06c3fb32adfb",
+  "notes": "Arena floors are zoned: worn and scuffed in the middle where fights happen, painted rubble, bones, banners, braziers and urns at the edges, and a darker, hazier back edge for depth. Each arena gets its own set of edge details.",
+  "releasedAt": "2027-01-01T14:22:05Z",
   "highlights": [
-    "Tab & screen transitions",
-    "Button squash & reward pops",
-    "Haptics with Settings toggle"
+    "Arena floor zoning",
+    "Worn battle-scarred middle",
+    "Painted edge details per arena"
   ]
 }
