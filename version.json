@@ -1,8 +1,8 @@
 {
-  "version": "12.7.34",
+  "version": "12.7.35",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.34/reel-squad-bundle-12.7.34.zip",
-  "sha256": "2fc6dac212939dfcc21028bc4f799a50b22d0a2ecddc014d63b066cd990b85a7",
-  "notes": "Units that die from poison now leave the green poison mark, and units that die from a vampire's bleed leave the shadow mark.",
-  "releasedAt": "2027-01-01T21:48:50Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.35/reel-squad-bundle-12.7.35.zip",
+  "sha256": "6b9f98d69fab45586d5b2980cb09904e779b99b4866d8d3e5551843f42e3597c",
+  "notes": "Emoji across the deck, talents, run end, skill cards, path choices and the 1v1 room are replaced with painted game icons, including locks, crossed blades and the options gear.",
+  "releasedAt": "2027-01-01T22:05:37Z"
 }
