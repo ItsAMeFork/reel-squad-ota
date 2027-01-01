@@ -1,11 +1,11 @@
 {
-  "version": "12.7.15",
+  "version": "12.7.16",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.15/reel-squad-bundle-12.7.15.zip",
-  "sha256": "dd8106422e83b426d010b043b40c2e46f992b7f7596b6a5981ebc06cea5abec3",
-  "notes": "Defeated units now leave broken equipment, bones or charred armor on the battlefield until the wave ends.",
-  "releasedAt": "2027-01-01T18:55:43Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.16/reel-squad-bundle-12.7.16.zip",
+  "sha256": "b4b2317d8eecdf56a3ddcf8beb8f3813ba44fab073b842d55ac8805870cf6943",
+  "notes": "Big ranged hits now create a painted burst of sparks and air at the struck unit.",
+  "releasedAt": "2027-01-01T19:06:01Z",
   "highlights": [
-    "Defeated units leave remains on the battlefield"
+    "Painted bursts for big ranged hits"
   ]
 }
