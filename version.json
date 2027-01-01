@@ -1,8 +1,8 @@
 {
-  "version": "12.7.38",
+  "version": "12.7.39",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.38/reel-squad-bundle-12.7.38.zip",
-  "sha256": "ce931c6c8f8bc65377bb357d54d7d4095f279e462fc4e4437568bbe22868f478",
-  "notes": "Huge hits now drop briefly into a muffled beat before music and sound return to normal.",
-  "releasedAt": "2027-01-01T23:33:30Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.39/reel-squad-bundle-12.7.39.zip",
+  "sha256": "f9c3947b5cdedecc8665f3fbf7fe8b8001e7a2a4d69e9acdb2e5bf4de951cab1",
+  "notes": "Ranged units, totems and enemies attacking the Sanctum now wind up, strike and recover with clearer attack poses.",
+  "releasedAt": "2027-01-01T23:40:42Z"
 }
