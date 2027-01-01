@@ -1,11 +1,11 @@
 {
-  "version": "12.7.30",
+  "version": "12.7.31",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.30/reel-squad-bundle-12.7.30.zip",
-  "sha256": "156e9da9b24b91855aff640084a1cc0eb5a6fba2d5960bd4f39a73ad8871b65c",
-  "notes": "The locked Daily Run screen now clearly shows its three unlock goals with painted icons and a button back to Battle.",
-  "releasedAt": "2027-01-01T21:12:12Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.31/reel-squad-bundle-12.7.31.zip",
+  "sha256": "f434fe5b5c7083d2df4efd15720e5cc31515039fc793ede06a21794f213d9c7e",
+  "notes": "Daily Run now shows today's modifier on a painted arena banner, counts down to the next challenge, and keeps the Bounties and Daily tabs.",
+  "releasedAt": "2027-01-01T21:21:00Z",
   "highlights": [
-    "Clearer Daily Run unlock screen"
+    "See today's Daily Run modifier before playing"
   ]
 }
