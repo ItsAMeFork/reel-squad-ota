@@ -1,11 +1,11 @@
 {
-  "version": "12.7.19",
+  "version": "12.7.20",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.19/reel-squad-bundle-12.7.19.zip",
-  "sha256": "c838d3760897309369e2e96d5a060f5afce836c89e65e5ebd7fb300ee24e7463",
-  "notes": "Defeated slimes, orcs, archers and shield units now leave their own painted remains.",
-  "releasedAt": "2027-01-01T19:32:48Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.20/reel-squad-bundle-12.7.20.zip",
+  "sha256": "6052da78edbdbe6b622258a0a377a0ee76d06dd06c92c1e8a7aab54cf8d3e48b",
+  "notes": "The spin button's status and your friend code are now easier to read on mobile.",
+  "releasedAt": "2027-01-01T19:40:53Z",
   "highlights": [
-    "More varied remains for defeated units"
+    "Clearer spin button and friend code labels"
   ]
 }
