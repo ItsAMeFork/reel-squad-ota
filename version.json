@@ -1,13 +1,12 @@
 {
-  "version": "12.7.11",
+  "version": "12.7.12",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.11/reel-squad-bundle-12.7.11.zip",
-  "sha256": "aaecfd40074b7a931b9306112c373dc4fd6d6bc4044c498b70881a8815ac2489",
-  "notes": "Deck grid scales to the screen on every phone ratio, arena wear is a bit more visible without a patch, melee heroes wind up with separate torso, weapon arm and legs.",
-  "releasedAt": "2027-01-01T16:13:19Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.12/reel-squad-bundle-12.7.12.zip",
+  "sha256": "20a5d9add3f984d3883a7c05da6520e9a836ceae97b5ddc0f4bd57cf62db6e22",
+  "notes": "Redrawn melee heroes and enemies attack with separate legs, torso and weapon arm through wind-up, strike and recovery. Big floor cracks and scorch marks now stay until the wave ends.",
+  "releasedAt": "2027-01-01T17:00:13Z",
   "highlights": [
-    "Deck grid fills the screen",
-    "Arena wear a bit clearer",
-    "Per-part melee wind-up"
+    "Redrawn melee attack animations",
+    "Floor battle marks last the whole wave"
   ]
 }
