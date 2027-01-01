@@ -1,12 +1,12 @@
 {
-  "version": "12.7.13",
+  "version": "12.7.14",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.13/reel-squad-bundle-12.7.13.zip",
-  "sha256": "0c61948c34338de98872c27d2debef70651096a8726c10cb58840d640eac2f1f",
-  "notes": "Smoother melee transitions between idle and attack, repainted hidden body parts, refined Inferno Paladin and Glacier Titan, and a clear gold charm when ready.",
-  "releasedAt": "2027-01-01T18:09:46Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.14/reel-squad-bundle-12.7.14.zip",
+  "sha256": "e792b2461532b7d8ed8117760bb4de224f1c06e40460ef9857eea090d3922f0f",
+  "notes": "Battle damage now stays on units until the wave ends, with painted dents, cracks, scorch marks and smoke from badly hurt units.",
+  "releasedAt": "2027-01-01T18:34:37Z",
   "highlights": [
-    "Smoother melee attacks",
-    "Gold charm when your ability is ready"
+    "Battle damage stays until the wave ends",
+    "Smoke from badly hurt units"
   ]
 }
