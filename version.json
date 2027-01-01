@@ -1,14 +1,13 @@
 {
-  "version": "12.7.9",
+  "version": "12.7.10",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.9/reel-squad-bundle-12.7.9.zip",
-  "sha256": "c302a018aa34c6303557edc1990188513126a514e646203f7c2bf1cfb81345ed",
-  "notes": "Clearer enemy tips, more visible battle-worn arena floors, brighter abyss details, a simpler Social screen with optional match settings, and punchier melee attacks.",
-  "releasedAt": "2027-01-01T15:04:03Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.10/reel-squad-bundle-12.7.10.zip",
+  "sha256": "a6460c626b666e3613c2b97352bd1e6ace3997a8e291383de21939e9a227350e",
+  "notes": "Worn arena middles now blend as soft scuffed paving instead of a dirt rectangle. Abyss edge props stay on screen on tall phones. Deck active squad no longer overlaps the last card.",
+  "releasedAt": "2027-01-01T15:42:31Z",
   "highlights": [
-    "Simpler Social screen",
-    "Punchier melee attacks",
-    "More visible arena details",
-    "Clearer counter-hero names"
+    "Arena floors — worn middles blend into the paving",
+    "Abyss edges — side props stay fully on screen",
+    "Squad deck — active squad panel no longer overlaps"
   ]
 }
