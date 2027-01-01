@@ -1,8 +1,8 @@
 {
-  "version": "12.7.36",
+  "version": "12.7.37",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.36/reel-squad-bundle-12.7.36.zip",
-  "sha256": "f4f7a849edc7eb7c8118b6fa70cd18342880349227646c93a493672dfcd4ef04",
-  "notes": "The last emoji and text symbols in the interface are now painted game art: the tutorial hand is a painted gauntlet, the welcome dialog and labels use painted icons, and locked heroes and talents show a brass padlock.",
-  "releasedAt": "2027-01-01T22:59:25Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.37/reel-squad-bundle-12.7.37.zip",
+  "sha256": "62bc9f39511610a3313a15313fe53d9b03674c457d39691975a5ecd561367dc8",
+  "notes": "Fixed skill-card name/stat overlap on all 18 skills at 360px and 320px, made 1v1 Match Options fit cleanly at 320px width, and fixed Match Options buttons (DONE, SWITCH, COPY, LEAVE ROOM) so they respond to taps while empty-panel taps keep the dialog open.",
+  "releasedAt": "2027-01-01T23:19:42Z"
 }
