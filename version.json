@@ -1,11 +1,11 @@
 {
-  "version": "12.7.17",
+  "version": "12.7.18",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.17/reel-squad-bundle-12.7.17.zip",
-  "sha256": "658bd615527f8e8e5f2b775ceced19c499dba57a3c7f1924f23ca79e74889b06",
-  "notes": "Your friend code and friends list now refresh reliably, even when the game is already syncing.",
-  "releasedAt": "2027-01-01T19:13:25Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.18/reel-squad-bundle-12.7.18.zip",
+  "sha256": "bfb1be318153db80bf3a2945de844d06e69cdf0dae3c679a03c9b8d26dc398b4",
+  "notes": "Damage numbers are easier to read. Rapid hits on the same unit combine, and critical hits stand out more clearly.",
+  "releasedAt": "2027-01-01T19:25:13Z",
   "highlights": [
-    "More reliable friends and friend code updates"
+    "Clearer damage numbers and critical hits"
   ]
 }
