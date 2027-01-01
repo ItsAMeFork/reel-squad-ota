@@ -1,8 +1,8 @@
 {
-  "version": "12.7.33",
+  "version": "12.7.34",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.33/reel-squad-bundle-12.7.33.zip",
-  "sha256": "91d316be0aedf887e90900c3418e6381a873431a249a2ec5dc660690bde7e839",
-  "notes": "The chapter picker now shows each chapter on its own painted arena art, with larger reward portraits and hero names. The selected chapter has a gold frame, and the rows slide in one after another.",
-  "releasedAt": "2027-01-01T21:41:24Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.34/reel-squad-bundle-12.7.34.zip",
+  "sha256": "2fc6dac212939dfcc21028bc4f799a50b22d0a2ecddc014d63b066cd990b85a7",
+  "notes": "Units that die from poison now leave the green poison mark, and units that die from a vampire's bleed leave the shadow mark.",
+  "releasedAt": "2027-01-01T21:48:50Z"
 }
