@@ -1,11 +1,11 @@
 {
-  "version": "12.7.21",
+  "version": "12.7.22",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.21/reel-squad-bundle-12.7.21.zip",
-  "sha256": "f3f405ff5e9df21487849dd88361cc5ba624fafce2379dd8d96230c69f7e6ad5",
-  "notes": "The Friends screen now has a more compact friend code panel with equal-width Copy and Share buttons.",
-  "releasedAt": "2027-01-01T19:49:26Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.22/reel-squad-bundle-12.7.22.zip",
+  "sha256": "19315867c11720a4653e222f358443bf64ae56400cbf0f860ebbf5c02f833cd3",
+  "notes": "Damage numbers now keep clear of unit health bars and star badges.",
+  "releasedAt": "2027-01-01T19:58:54Z",
   "highlights": [
-    "More compact Friends code panel"
+    "Clearer health bars: damage numbers stay off health bars and star badges"
   ]
 }
