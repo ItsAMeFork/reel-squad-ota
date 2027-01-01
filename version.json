@@ -1,12 +1,11 @@
 {
-  "version": "12.7.14",
+  "version": "12.7.15",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.14/reel-squad-bundle-12.7.14.zip",
-  "sha256": "e792b2461532b7d8ed8117760bb4de224f1c06e40460ef9857eea090d3922f0f",
-  "notes": "Battle damage now stays on units until the wave ends, with painted dents, cracks, scorch marks and smoke from badly hurt units.",
-  "releasedAt": "2027-01-01T18:34:37Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.15/reel-squad-bundle-12.7.15.zip",
+  "sha256": "dd8106422e83b426d010b043b40c2e46f992b7f7596b6a5981ebc06cea5abec3",
+  "notes": "Defeated units now leave broken equipment, bones or charred armor on the battlefield until the wave ends.",
+  "releasedAt": "2027-01-01T18:55:43Z",
   "highlights": [
-    "Battle damage stays until the wave ends",
-    "Smoke from badly hurt units"
+    "Defeated units leave remains on the battlefield"
   ]
 }
