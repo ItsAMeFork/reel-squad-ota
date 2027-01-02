@@ -1,8 +1,8 @@
 {
-  "version": "12.7.46",
+  "version": "12.7.47",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.46/reel-squad-bundle-12.7.46.zip",
-  "sha256": "9b6c65e2a348733d2b78faa6b8a2f0b3a1046060b670384a4e60424b6e683a71",
-  "notes": "The top of the battle screen is decluttered: the run goal appears once on a painted ribbon at the start and then tucks away (tap the wave label to see it again), the wave trait icon is smaller and tucked in the top-right corner, and the first-encounter trait tip is a compact painted ribbon that waits until the goal has left, so each intro shows one at a time.",
-  "releasedAt": "2027-01-02T02:13:39Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.47/reel-squad-bundle-12.7.47.zip",
+  "sha256": "abfa7cfde0d67c14e5c8a6189bb6f718ddbbfbcb3ff98f0caa6299ba6fbb987f",
+  "notes": "Critical hits are easier to read in a crowd: the red crit star behind the damage number and the crit flash are smaller, so they no longer cover the units, while crits still stand out from normal hits.",
+  "releasedAt": "2027-01-02T02:36:38Z"
 }
