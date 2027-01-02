@@ -1,11 +1,12 @@
 {
-  "version": "12.7.58",
+  "version": "12.7.59",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.58/reel-squad-bundle-12.7.58.zip",
-  "sha256": "a397b0788d771f236f14e3b3f6b22a5e2fca0bd145d1884443a299f3948598c2",
-  "notes": "Compact non-laddering unit HP bars and organic perspective slime floor puddles",
-  "releasedAt": "2027-01-02T08:18:17Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.59/reel-squad-bundle-12.7.59.zip",
+  "sha256": "0dc104981c917dd8bda4c165527eb74d46358a7b3762bd85b13f704629a6bc54",
+  "notes": "Sign-in footer hint clear of the frame, NEW ACCOUNT card fits the screen, units and HP bars no longer cut at the battle's left edge",
+  "releasedAt": "2027-01-02T09:36:48Z",
   "highlights": [
-    "Cleaner combat readability — sleeker unit HP bars that never stack into a wall, and natural foreshortened slime puddles"
+    "Readable sign-in — footer text clear of the frame, and the New Account card fits the screen",
+    "Battle edges — units and HP bars stay fully visible at the left edge"
   ]
 }
