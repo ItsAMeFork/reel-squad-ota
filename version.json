@@ -1,8 +1,8 @@
 {
-  "version": "12.7.51",
+  "version": "12.7.52",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.51/reel-squad-bundle-12.7.51.zip",
-  "sha256": "56c183de3515fbd558d404c4d39fbb01f7359c089c1d5115e11503c1a93010db",
-  "notes": "Battle HUD cleanup: FEVER gauge and FUSIONS tab moved off the arena floor onto the reel cabinet band, clear of the lever; fever announcements now appear in the upper arena below the objective banner",
-  "releasedAt": "2027-01-02T05:20:00Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.52/reel-squad-bundle-12.7.52.zip",
+  "sha256": "eaea17cb787b8b1c1398bfa16d9e7dd829a03af34d1937ed04291926ad053bbb",
+  "notes": "SQUAD LEVEL pick: the old in-battle banner (e.g. INFERNO PALADIN FUSED!) no longer ghosts through while the pick screen fades in; it fades out smoothly with the backdrop.",
+  "releasedAt": "2027-01-02T05:50:07Z"
 }
