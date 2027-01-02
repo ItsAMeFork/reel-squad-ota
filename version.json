@@ -1,8 +1,8 @@
 {
-  "version": "12.7.49",
+  "version": "12.7.50",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.49/reel-squad-bundle-12.7.49.zip",
-  "sha256": "dddf681c5d58e4c2265bab9cf25efc8a08ce4f7787e7623ccd04bb5cd379f7ac",
-  "notes": "Pick screens are clearer: the SQUAD LEVEL screen now sits over a darkened painting of the arena instead of a dark tiled void, its cards slide in one after another, and the glowing SPIN and HOLD highlights no longer show over pick screens. On TAP AN ALLY TO BLESS, the AUTO-PICK STRONGEST button moved under the banner so it no longer covers your allies, allies are lit brighter, frozen hit flashes no longer turn them grey, and long blessing text wraps instead of being cut off.",
-  "releasedAt": "2027-01-02T03:37:34Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.50/reel-squad-bundle-12.7.50.zip",
+  "sha256": "aeaaa119957bea88a85cc5817ccbc9f8108aa06b74147f2cbd461135f705eefd",
+  "notes": "Blessing picks are readable when allies stand on top of each other: on TAP AN ALLY TO BLESS, overlapping target rings now glide apart, each moved ring shows that ally's own portrait with a soft warm glow and a thin gold line back to the ally, and tapping a ring blesses the ally shown in it.",
+  "releasedAt": "2027-01-02T04:15:28Z"
 }
