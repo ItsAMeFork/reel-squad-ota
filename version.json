@@ -1,8 +1,8 @@
 {
-  "version": "12.7.60",
+  "version": "12.7.61",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.60/reel-squad-bundle-12.7.60.zip",
-  "sha256": "00c1bc4f7652fc1fe204274ee8ca59af6de84aef748cb2f92c5734b31f04baf9",
-  "notes": "Feel pass: each reel now thunks and bounces the moment it stops (before, all reels bounced together only after the spin ended). Sanctum hits show a local impact flash and shock ring on the sanctum instead of washing the whole screen red. Jackpot tease on the last reel builds tension with a smooth camera push-in, a growing gold glow and a heavier landing.",
-  "releasedAt": "2027-01-02T11:00:57Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.61/reel-squad-bundle-12.7.61.zip",
+  "sha256": "74dfb99f344399d220fc2bfc6998518c3fb7cb50cb0cc5bd141de8405e854ecc",
+  "notes": "Smoother menu transitions, clearer spawns, and improved jackpot anticipation.",
+  "releasedAt": "2027-01-02T15:01:56Z"
 }
