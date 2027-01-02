@@ -1,8 +1,11 @@
 {
-  "version": "12.7.56",
+  "version": "12.7.57",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.56/reel-squad-bundle-12.7.56.zip",
-  "sha256": "7b85687837e227aaa8a99d114b4fe3a9a1f1acddcc8e861d3d1b99f3fbcaf6ce",
-  "notes": "In crowded fights, spawn bonus tags (BANNER +40%, FIERY ARMOR, DOUBLE CAST, BOOST +6%, TWIN!) no longer overlap each other sideways, so every bonus is fully readable. While an in-battle banner such as GOLDEN CLERIC CHAMPION! is showing, the tags stay below it instead of hiding behind it.",
-  "releasedAt": "2027-01-02T07:10:19Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.57/reel-squad-bundle-12.7.57.zip",
+  "sha256": "0a6d9ed4e27391c136f72de4913307350683d686f66e5db316eb4b7f9233e6bb",
+  "notes": "Gold reward labels stay separated and never hide behind active banners",
+  "releasedAt": "2027-01-02T08:04:30Z",
+  "highlights": [
+    "Cleaner gold reward labels — stacked cleanly without overlapping or hiding behind banners"
+  ]
 }
