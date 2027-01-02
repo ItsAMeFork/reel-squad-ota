@@ -1,8 +1,8 @@
 {
-  "version": "12.7.41",
+  "version": "12.7.42",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.41/reel-squad-bundle-12.7.41.zip",
-  "sha256": "407b6f957bb8a8699fe81eb915703d998f9a9911eabe5db78c324073f4adde23",
-  "notes": "Units glow blue while charging and show a gold seal when their signature ability is ready.",
-  "releasedAt": "2027-01-01T23:56:55Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.42/reel-squad-bundle-12.7.42.zip",
+  "sha256": "c94590073a13cd2839cfadea76d66e9cca344110cce7ad8d4e8d71a009cc1ce0",
+  "notes": "More class abilities, summons, boss entrances and freezes now leave marks on units, light and the arena floor.",
+  "releasedAt": "2027-01-02T00:12:33Z"
 }
