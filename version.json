@@ -1,8 +1,8 @@
 {
-  "version": "12.7.48",
+  "version": "12.7.49",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.48/reel-squad-bundle-12.7.48.zip",
-  "sha256": "64203698122e0f6f42ea6aa4aeb67451e3d3222e17d6e3a9e591954534da852c",
-  "notes": "The KEEP FALLEN screen is now painted game art: the title sits on a painted red ribbon under a skull crest, over a darkened painting of the arena, and the screen animates in with the ribbon dropping into place, followed by the results and buttons, with a heavy haptic when the keep falls.",
-  "releasedAt": "2027-01-02T02:45:17Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.49/reel-squad-bundle-12.7.49.zip",
+  "sha256": "dddf681c5d58e4c2265bab9cf25efc8a08ce4f7787e7623ccd04bb5cd379f7ac",
+  "notes": "Pick screens are clearer: the SQUAD LEVEL screen now sits over a darkened painting of the arena instead of a dark tiled void, its cards slide in one after another, and the glowing SPIN and HOLD highlights no longer show over pick screens. On TAP AN ALLY TO BLESS, the AUTO-PICK STRONGEST button moved under the banner so it no longer covers your allies, allies are lit brighter, frozen hit flashes no longer turn them grey, and long blessing text wraps instead of being cut off.",
+  "releasedAt": "2027-01-02T03:37:34Z"
 }
