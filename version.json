@@ -1,11 +1,11 @@
 {
-  "version": "12.7.57",
+  "version": "12.7.58",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.57/reel-squad-bundle-12.7.57.zip",
-  "sha256": "0a6d9ed4e27391c136f72de4913307350683d686f66e5db316eb4b7f9233e6bb",
-  "notes": "Gold reward labels stay separated and never hide behind active banners",
-  "releasedAt": "2027-01-02T08:04:30Z",
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.58/reel-squad-bundle-12.7.58.zip",
+  "sha256": "a397b0788d771f236f14e3b3f6b22a5e2fca0bd145d1884443a299f3948598c2",
+  "notes": "Compact non-laddering unit HP bars and organic perspective slime floor puddles",
+  "releasedAt": "2027-01-02T08:18:17Z",
   "highlights": [
-    "Cleaner gold reward labels — stacked cleanly without overlapping or hiding behind banners"
+    "Cleaner combat readability — sleeker unit HP bars that never stack into a wall, and natural foreshortened slime puddles"
   ]
 }
