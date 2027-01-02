@@ -1,8 +1,8 @@
 {
-  "version": "12.7.54",
+  "version": "12.7.55",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.54/reel-squad-bundle-12.7.54.zip",
-  "sha256": "45f9a5f7ab0c3eb705d18fe5399211b8c483ac93373ac6cc7dd841f505a79bff",
-  "notes": "Spawn bonus tags (BANNER +40%, FIERY ARMOR, DOUBLE CAST, BOOST +6%, TWIN!) no longer disappear in crowded fights: they stay near the ally, trying spots just above it when the sides are blocked, and are drawn on top so the bonus stays readable.",
-  "releasedAt": "2027-01-02T06:28:20Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.55/reel-squad-bundle-12.7.55.zip",
+  "sha256": "15ce908d82d568b6247b8280d0ca9c243e5c53d267d00b2297e8bf1e06ed22a9",
+  "notes": "Spawn bonus tags in crowded fights no longer land exactly on top of each other: a tag that would cover another bonus tag moves to the nearest free spot nearby, so every bonus stays readable.",
+  "releasedAt": "2027-01-02T06:39:08Z"
 }
