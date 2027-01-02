@@ -1,8 +1,8 @@
 {
-  "version": "12.7.45",
+  "version": "12.7.46",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.45/reel-squad-bundle-12.7.45.zip",
-  "sha256": "a4ba0b7b06f59c2486121de05001946c4ce3c98a20d43d01b2db4ede5b2ed575",
-  "notes": "Crowded fights are easier to read: each health bar stays by its own unit and steps sideways instead of stacking into a ladder, and damage numbers pop right at the unit that was hit.",
-  "releasedAt": "2027-01-02T01:48:32Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.46/reel-squad-bundle-12.7.46.zip",
+  "sha256": "9b6c65e2a348733d2b78faa6b8a2f0b3a1046060b670384a4e60424b6e683a71",
+  "notes": "The top of the battle screen is decluttered: the run goal appears once on a painted ribbon at the start and then tucks away (tap the wave label to see it again), the wave trait icon is smaller and tucked in the top-right corner, and the first-encounter trait tip is a compact painted ribbon that waits until the goal has left, so each intro shows one at a time.",
+  "releasedAt": "2027-01-02T02:13:39Z"
 }
