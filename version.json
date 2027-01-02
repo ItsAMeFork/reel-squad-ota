@@ -1,8 +1,8 @@
 {
-  "version": "12.7.43",
+  "version": "12.7.44",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.43/reel-squad-bundle-12.7.43.zip",
-  "sha256": "fab291c9e62032e0dd99553a8b70fd4d7643c3271d268ef25ab9886ca43e76da",
-  "notes": "Solo blessings, hybrid fusions, champion jackpots and mythic pulls now leave gold seals on the hero and the floor, and Frost Surge leaves frost marks on chilled foes.",
-  "releasedAt": "2027-01-02T00:32:51Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.44/reel-squad-bundle-12.7.44.zip",
+  "sha256": "271cecc50214543979e61014770716036229086af6a3c89fba8006d4aaeb2d29",
+  "notes": "Arena floors now show a clearly worn, painted middle where the fights happen, tinted to each arena and still readable under the units.",
+  "releasedAt": "2027-01-02T01:25:44Z"
 }
