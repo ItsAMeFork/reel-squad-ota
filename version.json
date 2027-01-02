@@ -1,8 +1,8 @@
 {
-  "version": "12.7.42",
+  "version": "12.7.43",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.42/reel-squad-bundle-12.7.42.zip",
-  "sha256": "c94590073a13cd2839cfadea76d66e9cca344110cce7ad8d4e8d71a009cc1ce0",
-  "notes": "More class abilities, summons, boss entrances and freezes now leave marks on units, light and the arena floor.",
-  "releasedAt": "2027-01-02T00:12:33Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.43/reel-squad-bundle-12.7.43.zip",
+  "sha256": "fab291c9e62032e0dd99553a8b70fd4d7643c3271d268ef25ab9886ca43e76da",
+  "notes": "Solo blessings, hybrid fusions, champion jackpots and mythic pulls now leave gold seals on the hero and the floor, and Frost Surge leaves frost marks on chilled foes.",
+  "releasedAt": "2027-01-02T00:32:51Z"
 }
