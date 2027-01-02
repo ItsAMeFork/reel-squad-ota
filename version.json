@@ -1,8 +1,8 @@
 {
-  "version": "12.7.50",
+  "version": "12.7.51",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.50/reel-squad-bundle-12.7.50.zip",
-  "sha256": "aeaaa119957bea88a85cc5817ccbc9f8108aa06b74147f2cbd461135f705eefd",
-  "notes": "Blessing picks are readable when allies stand on top of each other: on TAP AN ALLY TO BLESS, overlapping target rings now glide apart, each moved ring shows that ally's own portrait with a soft warm glow and a thin gold line back to the ally, and tapping a ring blesses the ally shown in it.",
-  "releasedAt": "2027-01-02T04:15:28Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.51/reel-squad-bundle-12.7.51.zip",
+  "sha256": "56c183de3515fbd558d404c4d39fbb01f7359c089c1d5115e11503c1a93010db",
+  "notes": "Battle HUD cleanup: FEVER gauge and FUSIONS tab moved off the arena floor onto the reel cabinet band, clear of the lever; fever announcements now appear in the upper arena below the objective banner",
+  "releasedAt": "2027-01-02T05:20:00Z"
 }
