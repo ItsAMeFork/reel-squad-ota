@@ -1,12 +1,8 @@
 {
-  "version": "12.7.59",
+  "version": "12.7.60",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.59/reel-squad-bundle-12.7.59.zip",
-  "sha256": "0dc104981c917dd8bda4c165527eb74d46358a7b3762bd85b13f704629a6bc54",
-  "notes": "Sign-in footer hint clear of the frame, NEW ACCOUNT card fits the screen, units and HP bars no longer cut at the battle's left edge",
-  "releasedAt": "2027-01-02T09:36:48Z",
-  "highlights": [
-    "Readable sign-in — footer text clear of the frame, and the New Account card fits the screen",
-    "Battle edges — units and HP bars stay fully visible at the left edge"
-  ]
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.60/reel-squad-bundle-12.7.60.zip",
+  "sha256": "00c1bc4f7652fc1fe204274ee8ca59af6de84aef748cb2f92c5734b31f04baf9",
+  "notes": "Feel pass: each reel now thunks and bounces the moment it stops (before, all reels bounced together only after the spin ended). Sanctum hits show a local impact flash and shock ring on the sanctum instead of washing the whole screen red. Jackpot tease on the last reel builds tension with a smooth camera push-in, a growing gold glow and a heavier landing.",
+  "releasedAt": "2027-01-02T11:00:57Z"
 }
