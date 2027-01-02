@@ -1,8 +1,8 @@
 {
-  "version": "12.7.53",
+  "version": "12.7.54",
   "minNativeVersion": "12.2.2",
-  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.53/reel-squad-bundle-12.7.53.zip",
-  "sha256": "159b485dbdcc5c84e9e8b257fc36f754ef538bdc17c3016d11d8f48a8ccacdd5",
-  "notes": "Spawn bonus tags (BANNER +40%, FIERY ARMOR, DOUBLE CAST, BOOST +6%, TWIN!) now stay just above the ally that spawned instead of floating high into the empty sky, and show in their own colour on the dark pill, staying solid until they fade.",
-  "releasedAt": "2027-01-02T06:17:43Z"
+  "url": "https://github.com/ItsAMeFork/reel-squad-ota/releases/download/v12.7.54/reel-squad-bundle-12.7.54.zip",
+  "sha256": "45f9a5f7ab0c3eb705d18fe5399211b8c483ac93373ac6cc7dd841f505a79bff",
+  "notes": "Spawn bonus tags (BANNER +40%, FIERY ARMOR, DOUBLE CAST, BOOST +6%, TWIN!) no longer disappear in crowded fights: they stay near the ally, trying spots just above it when the sides are blocked, and are drawn on top so the bonus stays readable.",
+  "releasedAt": "2027-01-02T06:28:20Z"
 }
